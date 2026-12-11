@@ -911,27 +911,3 @@ a {
   height: 100%;
   border: 0;
 }
-
-/* Dental Implants Hero Spacing */
-.dental-implant-hero {
-    padding-top: 100px;
-    padding-bottom: 60px;
-}
-
-.dental-implant-hero .sub-text {
-    display: block;
-    margin-bottom: 15px;
-    clear: both;
-}
-
-.dental-implant-hero h1 {
-    margin-top: 0;
-    line-height: 1.25;
-}
-
-@media (max-width: 767px) {
-    .dental-implant-hero {
-        padding-top: 60px;
-        padding-bottom: 40px;
-    }
-}
